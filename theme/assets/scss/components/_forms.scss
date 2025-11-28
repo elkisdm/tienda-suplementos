@@ -1,0 +1,52 @@
+/**
+ * Forms component
+ */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="password"],
+textarea,
+select {
+	width: 100%;
+	padding: $spacing-sm $spacing-md;
+	font-family: $font-primary;
+	font-size: $font-size-base;
+	line-height: $line-height-base;
+	color: $color-text;
+	background-color: $color-bg;
+	border: 1px solid $color-border;
+	border-radius: $border-radius-md;
+	transition: border-color $transition-base;
+	
+	&:focus {
+		outline: none;
+		border-color: $color-primary;
+	}
+	
+	&::placeholder {
+		color: $color-text-muted;
+	}
+}
+
+label {
+	display: block;
+	margin-bottom: $spacing-xs;
+	font-weight: 500;
+	color: $color-text;
+}
+
+.form-group {
+	margin-bottom: $spacing-md;
+}
+
+.form-row {
+	display: flex;
+	gap: $spacing-md;
+	
+	.form-group {
+		flex: 1;
+	}
+}
+

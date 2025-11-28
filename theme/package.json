@@ -1,0 +1,23 @@
+{
+  "name": "tienda-suplementos-theme",
+  "version": "1.0.0",
+  "description": "Tema custom para tienda de suplementos - WordPress + WooCommerce",
+  "scripts": {
+    "sass": "sass assets/scss/main.scss:assets/css/main.css --style=expanded",
+    "sass:watch": "sass --watch assets/scss/main.scss:assets/css/main.css --style=expanded",
+    "sass:prod": "sass assets/scss/main.scss:assets/css/main.css --style=compressed",
+    "build": "npm run sass:prod",
+    "dev": "npm run sass:watch"
+  },
+  "keywords": [
+    "wordpress",
+    "woocommerce",
+    "theme"
+  ],
+  "author": "",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}
+

@@ -1,0 +1,110 @@
+/**
+ * Mixins SASS
+ * Funciones reutilizables para estilos
+ */
+
+// Responsive breakpoints
+@mixin respond-to($breakpoint) {
+	@if $breakpoint == xs {
+		@media (min-width: $breakpoint-xs) { @content; }
+	}
+	@if $breakpoint == sm {
+		@media (min-width: $breakpoint-sm) { @content; }
+	}
+	@if $breakpoint == md {
+		@media (min-width: $breakpoint-md) { @content; }
+	}
+	@if $breakpoint == lg {
+		@media (min-width: $breakpoint-lg) { @content; }
+	}
+	@if $breakpoint == xl {
+		@media (min-width: $breakpoint-xl) { @content; }
+	}
+}
+
+// Container
+@mixin container {
+	max-width: $container-max-width;
+	margin: 0 auto;
+	padding: 0 $container-padding;
+}
+
+// Flexbox utilities
+@mixin flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@mixin flex-between {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+// Buttons
+@mixin button-base {
+	display: inline-block;
+	padding: $spacing-sm $spacing-lg;
+	font-family: $font-primary;
+	font-size: $font-size-base;
+	font-weight: 600;
+	text-align: center;
+	text-decoration: none;
+	border: none;
+	border-radius: $border-radius-md;
+	cursor: pointer;
+	transition: all $transition-base;
+	
+	&:hover {
+		transform: translateY(-2px);
+		box-shadow: $shadow-md;
+	}
+	
+	&:active {
+		transform: translateY(0);
+	}
+}
+
+@mixin button-primary {
+	@include button-base;
+	background-color: $color-primary;
+	color: $color-bg;
+	
+	&:hover {
+		background-color: $color-primary-dark;
+		color: $color-bg;
+	}
+}
+
+@mixin button-secondary {
+	@include button-base;
+	background-color: $color-secondary;
+	color: $color-bg;
+	
+	&:hover {
+		background-color: darken($color-secondary, 10%);
+		color: $color-bg;
+	}
+}
+
+// Cards
+@mixin card {
+	background: $color-bg;
+	border-radius: $border-radius-lg;
+	box-shadow: $shadow-sm;
+	overflow: hidden;
+	transition: box-shadow $transition-base;
+	
+	&:hover {
+		box-shadow: $shadow-md;
+	}
+}
+
+// Grid
+@mixin grid($columns: 3, $gap: $spacing-lg) {
+	display: grid;
+	grid-template-columns: repeat($columns, 1fr);
+	gap: $gap;
+}
+

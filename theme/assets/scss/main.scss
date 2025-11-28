@@ -1,0 +1,37 @@
+/**
+ * Main stylesheet
+ * Entry point para todos los estilos del tema
+ */
+
+// Variables
+@import 'variables';
+
+// Mixins
+@import 'mixins';
+
+// Base styles
+@import 'base';
+
+// Layout
+@import 'layout';
+
+// Components
+@import 'components/header';
+@import 'components/footer';
+@import 'components/buttons';
+@import 'components/forms';
+@import 'components/product-card';
+
+// WooCommerce
+@import 'woocommerce/archive-product';
+@import 'woocommerce/single-product';
+@import 'woocommerce/cart';
+@import 'woocommerce/checkout';
+
+// Pages
+@import 'pages/home';
+@import 'pages/page';
+
+// Utilities
+@import 'utilities';
+

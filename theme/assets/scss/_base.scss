@@ -1,0 +1,77 @@
+/**
+ * Base styles
+ * Reset, tipografía base, elementos HTML
+ */
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	font-size: $font-size-base;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	font-family: $font-primary;
+	font-size: $font-size-base;
+	line-height: $line-height-base;
+	color: $color-text;
+	background-color: $color-bg;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+	font-family: $font-heading;
+	font-weight: 700;
+	line-height: $line-height-heading;
+	color: $color-text;
+	margin-bottom: $spacing-md;
+}
+
+h1 { font-size: $font-size-h1; }
+h2 { font-size: $font-size-h2; }
+h3 { font-size: $font-size-h3; }
+h4 { font-size: $font-size-h4; }
+h5 { font-size: $font-size-h5; }
+h6 { font-size: $font-size-h6; }
+
+p {
+	margin-bottom: $spacing-md;
+}
+
+a {
+	color: $color-primary;
+	text-decoration: none;
+	transition: color $transition-base;
+	
+	&:hover {
+		color: $color-primary-dark;
+	}
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+// Lists
+ul, ol {
+	margin-left: $spacing-lg;
+	margin-bottom: $spacing-md;
+}
+
+// Screen reader text
+.screen-reader-text {
+	clip: rect(1px, 1px, 1px, 1px);
+	position: absolute !important;
+	height: 1px;
+	width: 1px;
+	overflow: hidden;
+}
+

@@ -1,0 +1,90 @@
+/**
+ * Header component
+ */
+
+.site-header {
+	background-color: $color-bg;
+	border-bottom: 1px solid $color-border;
+	padding: $spacing-md 0;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	box-shadow: $shadow-sm;
+}
+
+.site-header .container {
+	@include flex-between;
+}
+
+.site-branding {
+	.site-title {
+		margin: 0;
+		font-size: $font-size-xl;
+		
+		a {
+			color: $color-text;
+			
+			&:hover {
+				color: $color-primary;
+			}
+		}
+	}
+}
+
+.main-navigation {
+	.menu-toggle {
+		display: none;
+		background: none;
+		border: none;
+		cursor: pointer;
+		padding: $spacing-sm;
+		
+		@include respond-to(sm) {
+			display: block;
+		}
+	}
+	
+	ul {
+		list-style: none;
+		margin: 0;
+		display: flex;
+		gap: $spacing-lg;
+		
+		@include respond-to(sm) {
+			flex-direction: column;
+			display: none;
+			
+			&.active {
+				display: flex;
+			}
+		}
+	}
+	
+	a {
+		color: $color-text;
+		font-weight: 500;
+		
+		&:hover {
+			color: $color-primary;
+		}
+	}
+}
+
+.header-cart {
+	.cart-contents {
+		position: relative;
+		display: flex;
+		align-items: center;
+		gap: $spacing-sm;
+		
+		.cart-count {
+			background-color: $color-primary;
+			color: $color-bg;
+			border-radius: $border-radius-full;
+			padding: 2px 6px;
+			font-size: $font-size-sm;
+			font-weight: 600;
+		}
+	}
+}
+

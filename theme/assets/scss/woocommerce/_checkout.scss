@@ -1,0 +1,46 @@
+/**
+ * WooCommerce Checkout
+ */
+
+.woocommerce-checkout {
+	.col2-set {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: $spacing-xl;
+		
+		@include respond-to(md) {
+			grid-template-columns: 1fr;
+		}
+	}
+	
+	.woocommerce-billing-fields,
+	.woocommerce-shipping-fields {
+		h3 {
+			margin-bottom: $spacing-md;
+		}
+	}
+	
+	#order_review {
+		@include card;
+		padding: $spacing-lg;
+		position: sticky;
+		top: 100px;
+		
+		.woocommerce-checkout-review-order-table {
+			width: 100%;
+			margin-bottom: $spacing-lg;
+			
+			td, th {
+				padding: $spacing-sm;
+				border-bottom: 1px solid $color-border;
+			}
+		}
+	}
+	
+	#payment {
+		margin-top: $spacing-lg;
+		padding-top: $spacing-lg;
+		border-top: 1px solid $color-border;
+	}
+}
+

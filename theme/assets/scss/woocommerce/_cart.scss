@@ -1,0 +1,45 @@
+/**
+ * WooCommerce Cart
+ */
+
+.woocommerce-cart {
+	.cart {
+		table {
+			width: 100%;
+			border-collapse: collapse;
+			
+			th, td {
+				padding: $spacing-md;
+				text-align: left;
+				border-bottom: 1px solid $color-border;
+			}
+			
+			th {
+				font-weight: 600;
+				background-color: $color-bg-light;
+			}
+		}
+	}
+	
+	.cart-collaterals {
+		margin-top: $spacing-xl;
+		
+		.cart_totals {
+			@include card;
+			padding: $spacing-lg;
+			
+			h2 {
+				margin-bottom: $spacing-md;
+			}
+			
+			table {
+				width: 100%;
+				
+				td {
+					text-align: right;
+				}
+			}
+		}
+	}
+}
+

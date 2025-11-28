@@ -1,0 +1,34 @@
+/**
+ * WooCommerce Archive Product (Shop page)
+ */
+
+.woocommerce-products-header {
+	margin-bottom: $spacing-xl;
+	text-align: center;
+}
+
+.products {
+	@include grid(3, $spacing-lg);
+	
+	@include respond-to(md) {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	
+	@include respond-to(sm) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.woocommerce-ordering {
+	margin-bottom: $spacing-lg;
+	
+	select {
+		padding: $spacing-sm $spacing-md;
+	}
+}
+
+.woocommerce-result-count {
+	margin-bottom: $spacing-md;
+	color: $color-text-light;
+}
+

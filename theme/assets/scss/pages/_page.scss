@@ -1,0 +1,43 @@
+/**
+ * Static pages styles
+ */
+
+.page-header {
+	margin-bottom: $spacing-xl;
+	text-align: center;
+	padding: $spacing-xl 0;
+	background-color: $color-bg-light;
+	
+	.page-title {
+		margin-bottom: $spacing-sm;
+	}
+}
+
+.page-content {
+	max-width: 800px;
+	margin: 0 auto;
+	
+	h2, h3 {
+		margin-top: $spacing-xl;
+	}
+}
+
+// FAQ page
+.faq-list {
+	.faq-item {
+		margin-bottom: $spacing-md;
+		padding: $spacing-md;
+		background-color: $color-bg-light;
+		border-radius: $border-radius-md;
+		
+		.faq-question {
+			font-weight: 600;
+			margin-bottom: $spacing-sm;
+		}
+		
+		.faq-answer {
+			color: $color-text-light;
+		}
+	}
+}
+

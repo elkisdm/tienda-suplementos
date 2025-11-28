@@ -1,0 +1,75 @@
+/**
+ * WooCommerce Single Product
+ */
+
+.single-product {
+	.product {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: $spacing-xl;
+		
+		@include respond-to(md) {
+			grid-template-columns: 1fr;
+		}
+	}
+	
+	.woocommerce-product-gallery {
+		margin-bottom: $spacing-lg;
+	}
+	
+	.summary {
+		.product_title {
+			font-size: $font-size-h2;
+			margin-bottom: $spacing-md;
+		}
+		
+		.price {
+			font-size: $font-size-h3;
+			color: $color-primary;
+			margin-bottom: $spacing-lg;
+		}
+	}
+	
+	// Secciones específicas para suplementos
+	.product-benefits,
+	.product-ingredients,
+	.product-usage,
+	.product-warnings {
+		margin-top: $spacing-xl;
+		padding: $spacing-lg;
+		background-color: $color-bg-light;
+		border-radius: $border-radius-lg;
+		
+		h3 {
+			margin-bottom: $spacing-md;
+			color: $color-primary;
+		}
+		
+		ul {
+			list-style: none;
+			margin-left: 0;
+			
+			li {
+				padding-left: $spacing-lg;
+				position: relative;
+				
+				&:before {
+					content: "✓";
+					position: absolute;
+					left: 0;
+					color: $color-success;
+					font-weight: bold;
+				}
+			}
+		}
+	}
+	
+	.related-products {
+		margin-top: $spacing-xxl;
+		
+		h2 {
+			margin-bottom: $spacing-lg;
+		}
+	}
+}
+

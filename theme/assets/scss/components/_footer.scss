@@ -1,0 +1,44 @@
+/**
+ * Footer component
+ */
+
+.site-footer {
+	background-color: $color-bg-dark;
+	color: $color-text-light;
+	padding: $spacing-xl 0 $spacing-md;
+	margin-top: $spacing-xxl;
+}
+
+.footer-widgets {
+	margin-bottom: $spacing-lg;
+}
+
+.site-info {
+	text-align: center;
+	padding-top: $spacing-md;
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+	
+	#footer-menu {
+		list-style: none;
+		margin: 0 0 $spacing-md;
+		display: flex;
+		justify-content: center;
+		gap: $spacing-lg;
+		flex-wrap: wrap;
+		
+		a {
+			color: $color-text-light;
+			
+			&:hover {
+				color: $color-bg;
+			}
+		}
+	}
+	
+	.copyright {
+		margin: 0;
+		font-size: $font-size-sm;
+		color: $color-text-muted;
+	}
+}
+

@@ -1,0 +1,21 @@
+/*
+Theme Name: Tienda Suplementos
+Theme URI: 
+Author: 
+Author URI: 
+Description: Tema custom para tienda de suplementos nutricionales en WordPress + WooCommerce. Sin page builders, frontend controlado por código.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: tienda-suplementos
+Tags: e-commerce, woocommerce, custom-theme, supplements
+*/
+
+/* 
+ * Este archivo contiene solo los headers del tema.
+ * Los estilos principales están en assets/scss/
+ */
+
